@@ -33,7 +33,6 @@ declare module '@deepseek-ai/schemastery' {
   export type { Schema }
 }
 
-declare module '@deepseek-ai/dsh-client-ui-settings-plugins/client' {}
 declare module '@deepseek-ai/dsh-client-ui-conversation/client' {}
 declare module '@deepseek-ai/dsh-client-ui-commands/client' {
   export interface SelectOption {

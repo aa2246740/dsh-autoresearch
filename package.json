@@ -36,7 +36,7 @@
   },
   "engines": {
     "node": ">=22.19.0",
-    "dsh": ">=0.2.2-rc.5 <0.2.3-0"
+    "dsh": ">=0.2.2-rc.5 <0.4.0-0"
   },
   "license": "MIT",
   "repository": {
@@ -61,29 +61,28 @@
         "@deepseek-ai/dsh-client-ui-conversation",
         "@deepseek-ai/dsh-client-ui-commands",
         "@deepseek-ai/dsh-client-ui-primitives",
-        "@deepseek-ai/dsh-client-ui-settings",
-        "@deepseek-ai/dsh-client-ui-settings-plugins"
+        "@deepseek-ai/dsh-client-ui-settings"
       ]
     },
     "compatibility": {
       "dshReleases": {
-        "0.2.2-rc.5": "compatible"
+        "0.2.2-rc.5": "compatible",
+        "0.3.0-rc.1": "compatible"
       }
     }
   },
   "peerDependencies": {
     "@deepseek-ai/cordis": "^4.0.2",
-    "@deepseek-ai/dsh": ">=0.2.2-rc.5 <0.2.3-0",
-    "@deepseek-ai/dsh-client-ui-commands": ">=0.2.2-rc.5 <0.2.3-0",
-    "@deepseek-ai/dsh-client-ui-conversation": ">=0.2.2-rc.5 <0.2.3-0",
-    "@deepseek-ai/dsh-client-ui-layout": ">=0.2.2-rc.5 <0.2.3-0",
-    "@deepseek-ai/dsh-client-ui-primitives": ">=0.2.2-rc.5 <0.2.3-0",
-    "@deepseek-ai/dsh-client-ui-settings": ">=0.2.2-rc.5 <0.2.3-0",
-    "@deepseek-ai/dsh-client-ui-settings-plugins": ">=0.2.2-rc.5 <0.2.3-0",
-    "@deepseek-ai/dsh-llm": ">=0.2.2-rc.5 <0.2.3-0",
-    "@deepseek-ai/dsh-session-projection": ">=0.2.2-rc.5 <0.2.3-0",
-    "@deepseek-ai/dsh-settings": ">=0.2.2-rc.5 <0.2.3-0",
-    "@deepseek-ai/dsh-tools": ">=0.2.2-rc.5 <0.2.3-0",
+    "@deepseek-ai/dsh": ">=0.2.2-rc.5 <0.4.0-0",
+    "@deepseek-ai/dsh-client-ui-commands": ">=0.2.2-rc.5 <0.4.0-0",
+    "@deepseek-ai/dsh-client-ui-conversation": ">=0.2.2-rc.5 <0.4.0-0",
+    "@deepseek-ai/dsh-client-ui-layout": ">=0.2.2-rc.5 <0.4.0-0",
+    "@deepseek-ai/dsh-client-ui-primitives": ">=0.2.2-rc.5 <0.4.0-0",
+    "@deepseek-ai/dsh-client-ui-settings": ">=0.2.2-rc.5 <0.4.0-0",
+    "@deepseek-ai/dsh-llm": ">=0.2.2-rc.5 <0.4.0-0",
+    "@deepseek-ai/dsh-session-projection": ">=0.2.2-rc.5 <0.4.0-0",
+    "@deepseek-ai/dsh-settings": ">=0.2.2-rc.5 <0.4.0-0",
+    "@deepseek-ai/dsh-tools": ">=0.2.2-rc.5 <0.4.0-0",
     "@deepseek-ai/schemastery": "^3.18.2",
     "react": "^18.2.0"
   },
@@ -101,9 +100,6 @@
       "optional": true
     },
     "@deepseek-ai/dsh-client-ui-settings": {
-      "optional": true
-    },
-    "@deepseek-ai/dsh-client-ui-settings-plugins": {
       "optional": true
     },
     "react": {
@@ -130,8 +126,7 @@
     "@deepseek-ai/dsh-client-ui-conversation": ">=0.2.2-rc.5 <0.2.3-0",
     "@deepseek-ai/dsh-client-ui-layout": ">=0.2.2-rc.5 <0.2.3-0",
     "@deepseek-ai/dsh-client-ui-primitives": ">=0.2.2-rc.5 <0.2.3-0",
-    "@deepseek-ai/dsh-client-ui-settings": ">=0.2.2-rc.5 <0.2.3-0",
-    "@deepseek-ai/dsh-client-ui-settings-plugins": ">=0.2.2-rc.5 <0.2.3-0"
+    "@deepseek-ai/dsh-client-ui-settings": ">=0.2.2-rc.5 <0.2.3-0"
   },
   "pnpm": {
     "packageExtensions": {

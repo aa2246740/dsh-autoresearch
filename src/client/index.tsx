@@ -1,7 +1,6 @@
 import { useEffect, useId, useRef, useState, useSyncExternalStore, type CSSProperties, type FormEvent } from 'react'
 import { createPortal } from 'react-dom'
 import { useAnchoredPosition } from './useAnchoredPosition.js'
-import type {} from '@deepseek-ai/dsh-client-ui-settings-plugins/client'
 import type {} from '@deepseek-ai/dsh-client-ui-conversation/client'
 import type {} from '@deepseek-ai/dsh-client-ui-commands/client'
 import type { CommandUiContract } from '@deepseek-ai/dsh-client-ui-commands/client'
@@ -958,8 +957,8 @@ export function apply(ctx: AnyCtx): void {
   }, (props: DockProps) => <AutoresearchDock ctx={ctx} {...props} />))
 
   const form = ctx.configForms.get('dsh-autoresearch')
-  ctx.slots.inject('settings.plugins.tab', () => ctx.slots.register({
-    name: 'settings.plugins.tab',
+  ctx.slots.inject('settings.section', () => ctx.slots.register({
+    name: 'settings.section',
     id: 'autoresearch',
     order: 40,
     label: 'Autoresearch',
